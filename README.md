@@ -43,12 +43,12 @@
   <img src="./assets/section-divider.svg" width="100%" alt="Section divider" />
 </div>
 
-## 📚 Complete Public Repository Index (All 35 Repos)
+## 📚 Selected Public Repositories (32)
 
-> **Interactive Explorer:** Click any category header below to expand or collapse the repositories. Every single one of my **35 public repositories** is documented here with direct links, tech stack tags, and live deployments.
+> Click a category heading to expand or collapse its repository list.
 
 <details open>
-<summary><strong>🚀 1. Flagship Full-Stack, SaaS &amp; AI Products (10 Repositories)</strong> — <em>Click to toggle</em></summary>
+<summary><strong>🚀 1. Flagship Full-Stack, SaaS &amp; AI Products (7 Repositories)</strong> — <em>Click to toggle</em></summary>
 <br />
 
 | # | Repository | Primary Stack | Description & Engineering Highlights | Links |
@@ -57,12 +57,9 @@
 | **02** | **[`VeryFact`](https://github.com/kingsmark16/VeryFact)** | `Python` `Java` `TypeScript` `Gemini AI` | Public, account-free fact checker for pasted text, public article URLs, and screenshots. Evaluates live search evidence with Gemini AI and produces shareable verdict reports with explanations and source links. | [Live ↗](https://veryfact.onrender.com) · [Repo](https://github.com/kingsmark16/VeryFact) |
 | **03** | **[`payment-integration`](https://github.com/kingsmark16/payment-integration)** | `TypeScript` `NestJS` `React` `Stripe` | Full-stack payment integration monorepo using pnpm workspaces, Stripe Embedded Elements, TanStack Query v5, and cryptographic webhook fulfillment. | [Repo](https://github.com/kingsmark16/payment-integration) |
 | **04** | **[`Letterly`](https://github.com/kingsmark16/Letterly)** | `TypeScript` `Next.js` `NestJS` `Prisma` | Platform for creating & sharing personalized interactive webpages for celebrations and occasions with custom music, Better Auth, and Docker. | [Live ↗](https://letterly-staging.vercel.app) · [Repo](https://github.com/kingsmark16/Letterly) |
-| **05** | **[`Tinta`](https://github.com/kingsmark16/Tinta)** | `TypeScript` `React Native` `Expo` `NestJS` | Private digital diary & mood-tracking monorepo with Expo Router mobile app, NestJS API, Vitest unit tests, and PostgreSQL/Prisma design. | [Repo](https://github.com/kingsmark16/Tinta) |
-| **06** | **[`mc.ai`](https://github.com/kingsmark16/mc.ai)** | `TypeScript` `React` `NestJS` `LangChain` | AI RAG document assistant that converts PDF, DOCX, and TXT files into AstraDB vector knowledge bases for grounded Gemini AI answers. | [Live ↗](https://mc.ai.mcanghel.fun) · [Repo](https://github.com/kingsmark16/mc.ai) |
-| **07** | **[`DocuScale`](https://github.com/kingsmark16/DocuScale)** | `TypeScript` `Next.js` `NestJS` `Redis` | Multi-tenant B2B SaaS document engine with 3 Docker backend replicas, NGINX load balancer, Better Auth, and `<1ms` Redis look-aside RBAC caching. | [Repo](https://github.com/kingsmark16/DocuScale) |
-| **08** | **[`PARSUWise`](https://github.com/kingsmark16/PARSUWise)** | `JavaScript` `React 19` `Express` `Prisma` | Capstone centralized role-based LMS for academic institutions with course builder, quizzes, real-time Socket.IO forums, and verifiable certificates. | [Live ↗](https://parsuwise.onrender.com) · [Repo](https://github.com/kingsmark16/PARSUWise) |
-| **09** | **[`CollegeRage`](https://github.com/kingsmark16/CollegeRage)** | `TypeScript` `React` `Express` `Docker` | Interactive 4K college memory gallery with audio player, Dropbox-backed admin media dashboard, PostgreSQL, NGINX, and Azure deployment. | [Live ↗](https://collegerage-fzahg5ekarathpf3.southeastasia-01.azurewebsites.net) · [Repo](https://github.com/kingsmark16/CollegeRage) |
-| **10** | **[`ABAABAAC`](https://github.com/kingsmark16/ABAABAAC)** | `TypeScript` `React` `Node.js` | Full-stack client/server web application featuring normalized media post pipelines, admin media viewing, and enhanced authentication. | [Repo](https://github.com/kingsmark16/ABAABAAC) |
+| **05** | **[`mc.ai`](https://github.com/kingsmark16/mc.ai)** | `TypeScript` `React` `NestJS` `LangChain` | AI RAG document assistant that converts PDF, DOCX, and TXT files into AstraDB vector knowledge bases for grounded Gemini AI answers. | [Live ↗](https://mc.ai.mcanghel.fun) · [Repo](https://github.com/kingsmark16/mc.ai) |
+| **06** | **[`PARSUWise`](https://github.com/kingsmark16/PARSUWise)** | `JavaScript` `React 19` `Express` `Prisma` | Capstone centralized role-based LMS for academic institutions with course builder, quizzes, real-time Socket.IO forums, and verifiable certificates. | [Live ↗](https://parsuwise.onrender.com) · [Repo](https://github.com/kingsmark16/PARSUWise) |
+| **07** | **[`CollegeRage`](https://github.com/kingsmark16/CollegeRage)** | `TypeScript` `React` `Express` `Docker` | Interactive 4K college memory gallery with audio player, Dropbox-backed admin media dashboard, PostgreSQL, NGINX, and Azure deployment. | [Live ↗](https://collegerage-fzahg5ekarathpf3.southeastasia-01.azurewebsites.net) · [Repo](https://github.com/kingsmark16/CollegeRage) |
 
 </details>
 
@@ -72,10 +69,10 @@
 
 | # | Repository | Primary Stack | Description & Engineering Highlights | Links |
 | :-: | :--- | :--- | :--- | :---: |
-| **11** | **[`NestFlux`](https://github.com/kingsmark16/NestFlux)** | `TypeScript` `NestJS` `Docker` `pnpm` | Modular file ingestion and image processing platform implementing an API Gateway and scheduled Transactional Outbox event dispatcher. | [Repo](https://github.com/kingsmark16/NestFlux) |
-| **12** | **[`Redis-caching-rate-limiter-with-nestjs-docker-and-nginx`](https://github.com/kingsmark16/Redis-caching-rate-limiter-with-nestjs-docker-and-nginx)** | `TypeScript` `NestJS` `Redis` `NGINX` | Production-style NestJS CRUD API with PostgreSQL, Prisma, Redis cache-aside TTL, distributed rate limiting, Swagger, Docker Compose & Jest E2E tests. | [Repo](https://github.com/kingsmark16/Redis-caching-rate-limiter-with-nestjs-docker-and-nginx) |
-| **13** | **[`nest.js`](https://github.com/kingsmark16/nest.js)** | `TypeScript` `NestJS` `Node.js` | Server-side architecture sandbox and modular backend patterns using the progressive NestJS framework. | [Repo](https://github.com/kingsmark16/nest.js) |
-| **14** | **[`go-learning`](https://github.com/kingsmark16/go-learning)** | `Go (Golang)` | Backend systems programming, concurrency patterns, and language fundamentals exploration in Go. | [Repo](https://github.com/kingsmark16/go-learning) |
+| **08** | **[`NestFlux`](https://github.com/kingsmark16/NestFlux)** | `TypeScript` `NestJS` `Docker` `pnpm` | Modular file ingestion and image processing platform implementing an API Gateway and scheduled Transactional Outbox event dispatcher. | [Repo](https://github.com/kingsmark16/NestFlux) |
+| **09** | **[`Redis-caching-rate-limiter-with-nestjs-docker-and-nginx`](https://github.com/kingsmark16/Redis-caching-rate-limiter-with-nestjs-docker-and-nginx)** | `TypeScript` `NestJS` `Redis` `NGINX` | Production-style NestJS CRUD API with PostgreSQL, Prisma, Redis cache-aside TTL, distributed rate limiting, Swagger, Docker Compose & Jest E2E tests. | [Repo](https://github.com/kingsmark16/Redis-caching-rate-limiter-with-nestjs-docker-and-nginx) |
+| **10** | **[`nest.js`](https://github.com/kingsmark16/nest.js)** | `TypeScript` `NestJS` `Node.js` | Server-side architecture sandbox and modular backend patterns using the progressive NestJS framework. | [Repo](https://github.com/kingsmark16/nest.js) |
+| **11** | **[`go-learning`](https://github.com/kingsmark16/go-learning)** | `Go (Golang)` | Backend systems programming, concurrency patterns, and language fundamentals exploration in Go. | [Repo](https://github.com/kingsmark16/go-learning) |
 
 </details>
 
@@ -85,10 +82,10 @@
 
 | # | Repository | Primary Stack | Description & Engineering Highlights | Links |
 | :-: | :--- | :--- | :--- | :---: |
-| **15** | **[`Bank-Queueing-System`](https://github.com/kingsmark16/Bank-Queueing-System)** | `Java` `DSA` `OOP` | Data Structures & Algorithms final project simulating real-time bank teller queue orchestration, priority handling, and customer service flow in Java. | [Repo](https://github.com/kingsmark16/Bank-Queueing-System) |
-| **16** | **[`movie-recommendation-system`](https://github.com/kingsmark16/movie-recommendation-system)** | `Java` `OOP` `Algorithms` | Java-based movie recommendation engine applying object-oriented design and filtering logic to match user preferences. | [Repo](https://github.com/kingsmark16/movie-recommendation-system) |
-| **17** | **[`contact-manager`](https://github.com/kingsmark16/contact-manager)** | `Java` `OOP` | Object-oriented contact management application built in Java for structured CRUD operations, search, and record persistence. | [Repo](https://github.com/kingsmark16/contact-manager) |
-| **18** | **[`movie-streaming-system`](https://github.com/kingsmark16/movie-streaming-system)** | `PHP` `JavaScript` `CSS3` `MySQL` | Full-featured movie and series streaming web system with user authentication, subscription tiers, genre catalogs, search, and custom video players. | [Repo](https://github.com/kingsmark16/movie-streaming-system) |
+| **12** | **[`Bank-Queueing-System`](https://github.com/kingsmark16/Bank-Queueing-System)** | `Java` `DSA` `OOP` | Data Structures & Algorithms final project simulating real-time bank teller queue orchestration, priority handling, and customer service flow in Java. | [Repo](https://github.com/kingsmark16/Bank-Queueing-System) |
+| **13** | **[`movie-recommendation-system`](https://github.com/kingsmark16/movie-recommendation-system)** | `Java` `OOP` `Algorithms` | Java-based movie recommendation engine applying object-oriented design and filtering logic to match user preferences. | [Repo](https://github.com/kingsmark16/movie-recommendation-system) |
+| **14** | **[`contact-manager`](https://github.com/kingsmark16/contact-manager)** | `Java` `OOP` | Object-oriented contact management application built in Java for structured CRUD operations, search, and record persistence. | [Repo](https://github.com/kingsmark16/contact-manager) |
+| **15** | **[`movie-streaming-system`](https://github.com/kingsmark16/movie-streaming-system)** | `PHP` `JavaScript` `CSS3` `MySQL` | Full-featured movie and series streaming web system with user authentication, subscription tiers, genre catalogs, search, and custom video players. | [Repo](https://github.com/kingsmark16/movie-streaming-system) |
 
 </details>
 
@@ -98,14 +95,14 @@
 
 | # | Repository | Primary Stack | Description & Engineering Highlights | Links |
 | :-: | :--- | :--- | :--- | :---: |
-| **19** | **[`FaithConneX`](https://github.com/kingsmark16/FaithConneX)** | `TypeScript` `Next.js 16` `React 19` `Tailwind CSS` | FaithTech Metro Manila Hackathon prototype for church connectivity & collaboration featuring an interactive map, needs/offers feed, and response coordination. | [Repo](https://github.com/kingsmark16/FaithConneX) |
-| **20** | **[`portfolio`](https://github.com/kingsmark16/portfolio)** | `Next.js` `TypeScript` `CSS3` `GSAP` | Official personal portfolio (`mcanghel.fun`) showcasing selected projects, technical skills, services, experience, live GitHub activity, and resume. | [Live ↗](https://www.mcanghel.fun) · [Repo](https://github.com/kingsmark16/portfolio) |
-| **21** | **[`Confession`](https://github.com/kingsmark16/Confession)** | `TypeScript` `React` `Vite` `Supabase` | Responsive pop-art interactive story page combining a paginated letter, music player, animated garden, memory gallery, and Supabase backend. | [Live ↗](https://confession4u.mcanghel.fun) · [Repo](https://github.com/kingsmark16/Confession) |
-| **22** | **[`heuristic-evaluation-web-reporting-site`](https://github.com/kingsmark16/heuristic-evaluation-web-reporting-site)** | `JavaScript` `React` `Vite` `Tailwind` | Interactive usability & DECIDE framework heuristic evaluation reporting platform for a Water Billing Management System with embedded PDFs & UI proposals. | [Live ↗](https://hewrs.vercel.app) · [Repo](https://github.com/kingsmark16/heuristic-evaluation-web-reporting-site) |
-| **23** | **[`React-Quiz-App`](https://github.com/kingsmark16/React-Quiz-App)** | `JavaScript` `React` `Vite` `CSS3` | Interactive frontend quiz application with dynamic question progression, instant feedback, and score summaries. | [Live ↗](https://react-quiz-app-nine-lyart.vercel.app) · [Repo](https://github.com/kingsmark16/React-Quiz-App) |
-| **24** | **[`nextjs-practice`](https://github.com/kingsmark16/nextjs-practice)** | `TypeScript` `Next.js` `CSS3` | Next.js App Router, server/client component composition, and modern React rendering sandbox. | [Repo](https://github.com/kingsmark16/nextjs-practice) |
-| **25** | **[`CV-Basic-HTML-and-CSS`](https://github.com/kingsmark16/CV-Basic-HTML-and-CSS)** | `HTML5` `CSS3` | Foundational semantic HTML5 and custom CSS3 curriculum vitae web layout. | [Repo](https://github.com/kingsmark16/CV-Basic-HTML-and-CSS) |
-| **26** | **[`resume_html_css`](https://github.com/kingsmark16/resume_html_css)** | `HTML5` `CSS3` | Responsive digital resume crafted with clean HTML5 and CSS3 typography. | [Repo](https://github.com/kingsmark16/resume_html_css) |
+| **16** | **[`FaithConneX`](https://github.com/kingsmark16/FaithConneX)** | `TypeScript` `Next.js 16` `React 19` `Tailwind CSS` | FaithTech Metro Manila Hackathon prototype for church connectivity & collaboration featuring an interactive map, needs/offers feed, and response coordination. | [Repo](https://github.com/kingsmark16/FaithConneX) |
+| **17** | **[`portfolio`](https://github.com/kingsmark16/portfolio)** | `Next.js` `TypeScript` `CSS3` `GSAP` | Official personal portfolio (`mcanghel.fun`) showcasing selected projects, technical skills, services, experience, live GitHub activity, and resume. | [Live ↗](https://www.mcanghel.fun) · [Repo](https://github.com/kingsmark16/portfolio) |
+| **18** | **[`Confession`](https://github.com/kingsmark16/Confession)** | `TypeScript` `React` `Vite` `Supabase` | Responsive pop-art interactive story page combining a paginated letter, music player, animated garden, memory gallery, and Supabase backend. | [Live ↗](https://confession4u.mcanghel.fun) · [Repo](https://github.com/kingsmark16/Confession) |
+| **19** | **[`heuristic-evaluation-web-reporting-site`](https://github.com/kingsmark16/heuristic-evaluation-web-reporting-site)** | `JavaScript` `React` `Vite` `Tailwind` | Interactive usability & DECIDE framework heuristic evaluation reporting platform for a Water Billing Management System with embedded PDFs & UI proposals. | [Live ↗](https://hewrs.vercel.app) · [Repo](https://github.com/kingsmark16/heuristic-evaluation-web-reporting-site) |
+| **20** | **[`React-Quiz-App`](https://github.com/kingsmark16/React-Quiz-App)** | `JavaScript` `React` `Vite` `CSS3` | Interactive frontend quiz application with dynamic question progression, instant feedback, and score summaries. | [Live ↗](https://react-quiz-app-nine-lyart.vercel.app) · [Repo](https://github.com/kingsmark16/React-Quiz-App) |
+| **21** | **[`nextjs-practice`](https://github.com/kingsmark16/nextjs-practice)** | `TypeScript` `Next.js` `CSS3` | Next.js App Router, server/client component composition, and modern React rendering sandbox. | [Repo](https://github.com/kingsmark16/nextjs-practice) |
+| **22** | **[`CV-Basic-HTML-and-CSS`](https://github.com/kingsmark16/CV-Basic-HTML-and-CSS)** | `HTML5` `CSS3` | Foundational semantic HTML5 and custom CSS3 curriculum vitae web layout. | [Repo](https://github.com/kingsmark16/CV-Basic-HTML-and-CSS) |
+| **23** | **[`resume_html_css`](https://github.com/kingsmark16/resume_html_css)** | `HTML5` `CSS3` | Responsive digital resume crafted with clean HTML5 and CSS3 typography. | [Repo](https://github.com/kingsmark16/resume_html_css) |
 
 </details>
 
@@ -115,15 +112,15 @@
 
 | # | Repository | Primary Stack | Description & Engineering Highlights | Links |
 | :-: | :--- | :--- | :--- | :---: |
-| **27** | **[`multi-agent-orchestration`](https://github.com/kingsmark16/multi-agent-orchestration)** | `AI Agents` `Architecture` | Exploration of multi-agent coordination patterns, task delegation, and autonomous workflow orchestration. | [Repo](https://github.com/kingsmark16/multi-agent-orchestration) |
-| **28** | **[`dev-atlas`](https://github.com/kingsmark16/dev-atlas)** | `Developer Tools` | Developer atlas workspace and engineering reference repository. | [Repo](https://github.com/kingsmark16/dev-atlas) |
-| **29** | **[`kingsmark16`](https://github.com/kingsmark16/kingsmark16)** | `Markdown` `SVG` | Special GitHub profile repository housing custom animated SVG telemetry banners, architecture blueprints, and recruiter documentation. | [Repo](https://github.com/kingsmark16/kingsmark16) |
-| **30** | **[`git-github`](https://github.com/kingsmark16/git-github)** | `JavaScript` `Git` | Hands-on laboratory for Git branching strategies, conflict resolution, and multi-branch workflows. | [Repo](https://github.com/kingsmark16/git-github) |
-| **31** | **[`skills-introduction-to-github`](https://github.com/kingsmark16/skills-introduction-to-github)** | `GitHub Workflow` | GitHub Skills repository exercise covering branches, commits, and pull requests. | [Repo](https://github.com/kingsmark16/skills-introduction-to-github) |
-| **32** | **[`skills-introduction-to-github1`](https://github.com/kingsmark16/skills-introduction-to-github1)** | `GitHub Workflow` | Automated GitHub Skills exercise on collaborative repository workflows. | [Repo](https://github.com/kingsmark16/skills-introduction-to-github1) |
-| **33** | **[`crm`](https://github.com/kingsmark16/crm)** *(Fork)* | `Agentic CRM` | Open-source, agentic-first CRM architecture reference and exploration. | [Repo](https://github.com/kingsmark16/crm) |
-| **34** | **[`skills`](https://github.com/kingsmark16/skills)** *(Fork)* | `Agentic Workflows` | Agentic development skills and engineering workflow references. | [Repo](https://github.com/kingsmark16/skills) |
-| **35** | **[`introduction-to-github`](https://github.com/kingsmark16/introduction-to-github)** *(Fork)* | `GitHub Skills` | Upstream GitHub starter workflow template and documentation reference. | [Repo](https://github.com/kingsmark16/introduction-to-github) |
+| **24** | **[`multi-agent-orchestration`](https://github.com/kingsmark16/multi-agent-orchestration)** | `AI Agents` `Architecture` | Exploration of multi-agent coordination patterns, task delegation, and autonomous workflow orchestration. | [Repo](https://github.com/kingsmark16/multi-agent-orchestration) |
+| **25** | **[`dev-atlas`](https://github.com/kingsmark16/dev-atlas)** | `Developer Tools` | Developer atlas workspace and engineering reference repository. | [Repo](https://github.com/kingsmark16/dev-atlas) |
+| **26** | **[`kingsmark16`](https://github.com/kingsmark16/kingsmark16)** | `Markdown` `SVG` | Special GitHub profile repository housing custom animated SVG telemetry banners, architecture blueprints, and recruiter documentation. | [Repo](https://github.com/kingsmark16/kingsmark16) |
+| **27** | **[`git-github`](https://github.com/kingsmark16/git-github)** | `JavaScript` `Git` | Hands-on laboratory for Git branching strategies, conflict resolution, and multi-branch workflows. | [Repo](https://github.com/kingsmark16/git-github) |
+| **28** | **[`skills-introduction-to-github`](https://github.com/kingsmark16/skills-introduction-to-github)** | `GitHub Workflow` | GitHub Skills repository exercise covering branches, commits, and pull requests. | [Repo](https://github.com/kingsmark16/skills-introduction-to-github) |
+| **29** | **[`skills-introduction-to-github1`](https://github.com/kingsmark16/skills-introduction-to-github1)** | `GitHub Workflow` | Automated GitHub Skills exercise on collaborative repository workflows. | [Repo](https://github.com/kingsmark16/skills-introduction-to-github1) |
+| **30** | **[`crm`](https://github.com/kingsmark16/crm)** *(Fork)* | `Agentic CRM` | Open-source, agentic-first CRM architecture reference and exploration. | [Repo](https://github.com/kingsmark16/crm) |
+| **31** | **[`skills`](https://github.com/kingsmark16/skills)** *(Fork)* | `Agentic Workflows` | Agentic development skills and engineering workflow references. | [Repo](https://github.com/kingsmark16/skills) |
+| **32** | **[`introduction-to-github`](https://github.com/kingsmark16/introduction-to-github)** *(Fork)* | `GitHub Skills` | Upstream GitHub starter workflow template and documentation reference. | [Repo](https://github.com/kingsmark16/introduction-to-github) |
 
 </details>
 
