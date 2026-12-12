@@ -1,7 +1,7 @@
 <div align="center">
 
-  <a href="./assets/ascii-portrait.svg">
-    <img src="./assets/ascii-portrait.svg" width="420" alt="ASCII portrait of Mark Angel Concina in cyan and violet" />
+  <a href="./assets/ascii-portrait.png">
+    <img src="./assets/ascii-portrait.png" width="420" alt="ASCII portrait of Mark Angel Concina in cyan and violet" />
   </a>
 
   <br />
