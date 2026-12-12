@@ -147,28 +147,6 @@
 </div>
 
 <div align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt="Section divider" />
-</div>
-
-## 📬 Let's Build Something Worth Remembering
-
-I enjoy engineering products where **clean architecture, scalable backend systems, and thoughtful user experience** coexist. Whether you're a **recruiter or hiring manager** looking for a dedicated **Full-Stack / Backend Engineer**, or a builder with an ambitious problem that deserves a polished solution—**let's talk**.
-
-<div align="center">
-
-  <a href="mailto:mrkconcina@gmail.com"><img src="https://img.shields.io/badge/Email-mrkconcina%40gmail.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/mark-angel-concina-32a677354"><img src="https://img.shields.io/badge/LinkedIn-Mark_Angel_Concina-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.mcanghel.fun"><img src="https://img.shields.io/badge/Portfolio-www.mcanghel.fun-7C5CFC?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.mcanghel.fun/Concina_Mark_Angel_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-10B981?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" alt="Resume PDF" /></a>
-
-  <br />
-
-  <a href="https://instagram.com/mc.anghel"><img src="https://img.shields.io/badge/Instagram-%40mc.anghel-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://facebook.com/mcanghel.concina"><img src="https://img.shields.io/badge/Facebook-Mark_Angel_Concina-1877F2?style=flat-square&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
-  <a href="https://tiktok.com/@kingsmark16"><img src="https://img.shields.io/badge/TikTok-%40kingsmark16-000000?style=flat-square&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
-
-  <br /><br />
-
   <sub>Designed with intention. Engineered for scale. Shipped by <a href="https://github.com/kingsmark16"><strong>@kingsmark16 (Mark Angel Concina)</strong></a> · Camarines Sur, Philippines 🇵🇭</sub>
 
   <br />
